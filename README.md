@@ -3,7 +3,7 @@
 A Claude skill that walks a FileMaker developer through publishing their own skill on GitHub,
 so other developers can install it in Claude Code, the Claude app and Claude.ai.
 
-**Learn more:** [Lesson 07: Your First FileMaker Skill on GitHub](https://www.cadenceux.com.au/academy/filemaker-skill-on-github) and [Lesson 09: Ship Updates to a Published FileMaker Skill](https://www.cadenceux.com.au/academy/share-filemaker-skill-github), in the free Train Your FileMaker AI Agent class.
+**Learn more:** every CadenceUX skill, and how to install it, is on the [CadenceUX Community page](https://www.cadenceux.com.au/community).
 
 It covers what a general Git guide doesn't:
 
