@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.2 — 2026-12-22
+
+`fmp-dev-orchestrator` owns the stack check again; `cadenceux-dx` is retired.
+
+### Changed
+
+- The update self-check is left to `fmp-dev-orchestrator` (4.0 or later) when it's installed.
+
+### Verified
+
+- `validate_skill.py` clean. Evals not re-run: only a skill name changed.
+
 ## 1.1.1 — 2026-11-19
 
 `cadenceux-dx` replaces the retired `fmp-dev-orchestrator`, and Claris's public FileMaker
